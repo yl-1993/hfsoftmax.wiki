@@ -1,5 +1,5 @@
 ## Pretrained Models
-[resnet50](https://drive.google.com/file/d/1lpISiMyhxzKaX886WJzPzLXDl94uFxtv/view?usp=sharing)
+[resnet50](https://drive.google.com/open?id=1HwIcPVrtSXpcrydhcNwcZcWgxkcGyDtf)
 
 ## FAQ
 **Q**: "An MPI process has executed an operation involving a call to the "fork()" system call to create a child process."
