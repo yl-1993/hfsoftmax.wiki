@@ -11,6 +11,8 @@
 |[resnet101-softmax](https://drive.google.com/file/d/1Dvp_I1DDkLoasmerGFOs2pIvGZTNfsnT/view?usp=sharing)|0.9942(0.0036)|0.9593(0.0103)|0.9957(0.0026)|0.9507(0.0124)|
 |[resnet101-cosface](https://drive.google.com/file/d/1thf_3PK-h6N4NHJmuJ55Ynof1M_GYv2D/view?usp=sharing)|0.9967(0.0030)|0.9558(0.0117)|0.9957(0.0029)|0.9271(0.0155)|
 
+Download models from [BaiduYun](https://pan.baidu.com/s/1dOsPwpctrWW2Rfd8F8SUig) (passwd: empb)
+
 ## FAQ
 **Q**: "An MPI process has executed an operation involving a call to the "fork()" system call to create a child process."
 
